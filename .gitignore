@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Dataset (too large for GitHub, users must add their own)
+dataset/
+
+# Trained model files (large binary, keep repo lightweight)
+models/*.h5
+models/*.keras
+models/accuracy.png
+models/class_names.json
+
+# Keep folder structure but ignore uploaded prediction images
+static/uploads/*
+!static/uploads/.gitkeep
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+*.log
